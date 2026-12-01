@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.20] - 2026-12-01
+
+### Changed
+
+- Forked from `kaleido1/GitSync-Portal` and republished as `vault-gitsync-portal`, now maintained by wd2010.
+- Added a settings toggle for the mass-deletion safety stop, so users who regularly move or reorganize large batches of files can disable it.
+- Token and sync-state from the original `gitsync-portal` plugin are now treated as legacy identities and migrate automatically.
+
 ## [2.1.19] - 2026-08-21
 
 ### Changed
