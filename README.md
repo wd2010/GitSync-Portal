@@ -52,10 +52,10 @@ Works the same way on **Android, iOS, Windows, macOS, and Linux**.
 
 ### Manual install
 
-Download `main.js`, `manifest.json`, and `styles.css` from the [latest release](https://github.com/kaleido1/GitSync-Portal/releases/latest) into:
+Download `main.js`, `manifest.json`, and `styles.css` from the [latest release](https://github.com/wd2010/GitSync-Portal/releases/latest) into:
 
 ```text
-<Vault>/.obsidian/plugins/gitsync-portal/
+<Vault>/.obsidian/plugins/vault-gitsync-portal/
 ```
 
 Reload Obsidian and enable **GitSync Portal** under **Settings → Community plugins**. Don't nest the files in a subfolder or install from a ZIP.
@@ -151,7 +151,7 @@ scripts/                  Build/release checks and test scripts
 
 ## Project history
 
-This repository originated from `MorganTian886/Obsidian_Viewer`; the Git history retains the original authorship. The cross-platform rewrite and all releases since are independently maintained by [Kai Liu](https://github.com/kaleido1).
+This repository is a fork of [kaleido1/GitSync-Portal](https://github.com/kaleido1/GitSync-Portal), which in turn originated from `MorganTian886/Obsidian_Viewer`; the Git history retains the original authorship. It is maintained by [wd2010](https://github.com/wd2010) with additional features and fixes on top of the upstream project.
 
 ## License
 

@@ -1,12 +1,12 @@
 {
-  "name": "gitsync-portal",
+  "name": "vault-gitsync-portal",
   "version": "2.1.19",
   "private": true,
   "description": "Cross-platform GitHub vault synchronization for Obsidian",
-  "author": "Kai Liu",
+  "author": "wd2010",
   "repository": {
     "type": "git",
-    "url": "https://github.com/kaleido1/GitSync-Portal.git"
+    "url": "https://github.com/wd2010/GitSync-Portal.git"
   },
   "main": "main.js",
   "scripts": {

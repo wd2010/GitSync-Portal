@@ -32,7 +32,7 @@ Choose **System default** to follow Obsidian, or select a language explicitly in
 Place the release files in:
 
 ```text
-<Vault>/.obsidian/plugins/gitsync-portal/
+<Vault>/.obsidian/plugins/vault-gitsync-portal/
 ├── main.js
 ├── manifest.json
 └── styles.css

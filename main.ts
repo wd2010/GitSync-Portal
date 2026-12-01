@@ -14,10 +14,10 @@ import { registerQuizProcessors, QuizProgress } from "./src/quiz";
 import { GitHubSyncMode, GitHubSyncService, GitHubSyncStatus } from "./src/github-sync";
 import { LANGUAGE_OPTIONS, LanguageSetting, TranslationKey, formatDateTime, translate } from "./src/i18n";
 
-const PLUGIN_ID = "gitsync-portal";
-const LEGACY_PLUGIN_IDS = ["gitsync-port", "obsidian-viewer"] as const;
-const GITHUB_TOKEN_SECRET_ID = "gitsync-portal-github-token";
-const LEGACY_GITHUB_TOKEN_SECRET_IDS = ["gitsync-port-github-token", "obsidian-viewer-github-token"] as const;
+const PLUGIN_ID = "vault-gitsync-portal";
+const LEGACY_PLUGIN_IDS = ["gitsync-portal", "gitsync-port", "obsidian-viewer"] as const;
+const GITHUB_TOKEN_SECRET_ID = "vault-gitsync-portal-github-token";
+const LEGACY_GITHUB_TOKEN_SECRET_IDS = ["gitsync-portal-github-token", "gitsync-port-github-token", "obsidian-viewer-github-token"] as const;
 
 export interface ViewerSettings {
   language: LanguageSetting;
@@ -40,6 +40,7 @@ export interface ViewerSettings {
   syncGitignoreAffectsPull: boolean;
   syncIgnorePatterns: string;
   syncMaxFileSizeMb: number;
+  syncMassDeletionGuard: boolean;
   syncOnStartup: boolean;
   syncOnSave: boolean;
   syncPeriodically: boolean;
@@ -82,6 +83,7 @@ const DEFAULT_SETTINGS: ViewerSettings = {
   syncGitignoreAffectsPull: false,
   syncIgnorePatterns: "",
   syncMaxFileSizeMb: 50,
+  syncMassDeletionGuard: true,
   syncOnStartup: false,
   syncOnSave: false,
   syncPeriodically: false,

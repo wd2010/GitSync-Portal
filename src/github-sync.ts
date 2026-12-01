@@ -219,7 +219,7 @@ export class GitHubSyncService {
 
     this.update("scanning", this.plugin.t("statusHashing"));
     const local = await this.getLocalSnapshot();
-    if (base) {
+    if (base && this.plugin.settings.syncMassDeletionGuard) {
       if (mode !== "pull-only") this.assertNoMassDeletion("local", base.files, local);
       if (mode !== "push-only") this.assertNoMassDeletion("remote", base.files, remote.files);
     }
@@ -770,7 +770,7 @@ export class GitHubSyncService {
         Accept: "application/vnd.github+json",
         Authorization: `Bearer ${token}`,
         "X-GitHub-Api-Version": API_VERSION,
-        "User-Agent": "gitsync-portal",
+        "User-Agent": "vault-gitsync-portal",
       },
       contentType: "application/json",
       body: body === undefined ? undefined : JSON.stringify(body),

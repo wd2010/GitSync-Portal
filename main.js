@@ -1163,6 +1163,9 @@ var GitSyncPortalSettingTab = class extends import_obsidian2.PluginSettingTab {
           this.numberDefinition("maxFileSize", "maxFileSizeDescription", this.plugin.settings.syncMaxFileSizeMb, 1, 99, (value) => {
             this.plugin.settings.syncMaxFileSizeMb = value;
           }),
+          this.toggleDefinition("massDeletionGuard", "massDeletionGuardDescription", this.plugin.settings.syncMassDeletionGuard, (value) => {
+            this.plugin.settings.syncMassDeletionGuard = value;
+          }),
           this.renderDefinition("useGitignore", this.plugin.t("useGitignoreDescription"), (setting) => {
             setting.addToggle((toggle) => toggle.setValue(this.plugin.settings.syncUseGitignore).onChange(async (value) => {
               this.plugin.settings.syncUseGitignore = value;
@@ -1811,7 +1814,7 @@ var GitHubSyncService = class {
     const base = this.plugin.settings.lastSyncedCommit ? await this.tryGetSnapshot(token, this.plugin.settings.lastSyncedCommit) : null;
     this.update("scanning", this.plugin.t("statusHashing"));
     const local = await this.getLocalSnapshot();
-    if (base) {
+    if (base && this.plugin.settings.syncMassDeletionGuard) {
       if (mode !== "pull-only") this.assertNoMassDeletion("local", base.files, local);
       if (mode !== "push-only") this.assertNoMassDeletion("remote", base.files, remote.files);
     }
@@ -2297,7 +2300,7 @@ var GitHubSyncService = class {
         Accept: "application/vnd.github+json",
         Authorization: `Bearer ${token}`,
         "X-GitHub-Api-Version": API_VERSION,
-        "User-Agent": "gitsync-portal"
+        "User-Agent": "vault-gitsync-portal"
       },
       contentType: "application/json",
       body: body === void 0 ? void 0 : JSON.stringify(body),
@@ -2652,6 +2655,8 @@ var EN = {
   localSide: "local vault",
   remoteSide: "GitHub repository",
   massDeletionBlocked: "Safety stop: {side} is missing {missing} of {total} previously synchronized files. Sync was stopped to prevent a large accidental deletion. Restore or review the missing files before syncing again.",
+  massDeletionGuard: "Mass-deletion safety stop",
+  massDeletionGuardDescription: "Stop syncing when many previously synchronized files disappear at once, to prevent large accidental deletions. Turn off if you regularly move or reorganize large batches of files.",
   tokenRequired: "Save a GitHub token in GitSync Portal settings first.",
   remoteTreeTooLarge: "The remote repository tree exceeds GitHub's recursive read limit. Sync stopped to avoid missing files.",
   statusScanning: "Scanning: {path}",
@@ -2847,6 +2852,8 @@ var ZH = {
   localSide: "\u672C\u5730\u77E5\u8BC6\u5E93",
   remoteSide: "GitHub \u4ED3\u5E93",
   massDeletionBlocked: "\u5B89\u5168\u7194\u65AD\uFF1A{side} \u7F3A\u5C11\u4E0A\u6B21\u5DF2\u540C\u6B65\u7684 {total} \u4E2A\u6587\u4EF6\u4E2D\u7684 {missing} \u4E2A\u3002\u4E3A\u9632\u6B62\u5927\u89C4\u6A21\u8BEF\u5220\uFF0C\u5DF2\u505C\u6B62\u540C\u6B65\uFF1B\u8BF7\u5148\u6062\u590D\u6216\u6838\u5BF9\u7F3A\u5931\u6587\u4EF6\u3002",
+  massDeletionGuard: "\u5927\u89C4\u6A21\u8BEF\u5220\u7194\u65AD",
+  massDeletionGuardDescription: "\u5F53\u5927\u91CF\u5DF2\u540C\u6B65\u6587\u4EF6\u7A81\u7136\u6D88\u5931\u65F6\u505C\u6B62\u540C\u6B65\uFF0C\u9632\u6B62\u5927\u89C4\u6A21\u8BEF\u5220\u3002\u5982\u679C\u4F60\u7ECF\u5E38\u6279\u91CF\u79FB\u52A8\u6216\u6574\u7406\u5927\u91CF\u6587\u4EF6\uFF0C\u53EF\u4EE5\u5173\u95ED\u6B64\u5F00\u5173\u3002",
   tokenRequired: "\u8BF7\u5148\u5728 GitSync Portal \u8BBE\u7F6E\u4E2D\u4FDD\u5B58 GitHub token\u3002",
   remoteTreeTooLarge: "\u8FDC\u7AEF\u4ED3\u5E93\u6587\u4EF6\u6811\u8D85\u8FC7 GitHub \u5355\u6B21\u9012\u5F52\u8BFB\u53D6\u4E0A\u9650\uFF0C\u5DF2\u505C\u6B62\u540C\u6B65\u4EE5\u907F\u514D\u9057\u6F0F\u6587\u4EF6\u3002",
   statusScanning: "\u6B63\u5728\u626B\u63CF\uFF1A{path}",
@@ -3966,10 +3973,10 @@ function systemLocale() {
 }
 
 // main.ts
-var PLUGIN_ID = "gitsync-portal";
-var LEGACY_PLUGIN_IDS2 = ["gitsync-port", "obsidian-viewer"];
-var GITHUB_TOKEN_SECRET_ID = "gitsync-portal-github-token";
-var LEGACY_GITHUB_TOKEN_SECRET_IDS = ["gitsync-port-github-token", "obsidian-viewer-github-token"];
+var PLUGIN_ID = "vault-gitsync-portal";
+var LEGACY_PLUGIN_IDS2 = ["gitsync-portal", "gitsync-port", "obsidian-viewer"];
+var GITHUB_TOKEN_SECRET_ID = "vault-gitsync-portal-github-token";
+var LEGACY_GITHUB_TOKEN_SECRET_IDS = ["gitsync-portal-github-token", "gitsync-port-github-token", "obsidian-viewer-github-token"];
 var DEFAULT_SETTINGS = {
   language: "auto",
   homeNote: "",
@@ -3991,6 +3998,7 @@ var DEFAULT_SETTINGS = {
   syncGitignoreAffectsPull: false,
   syncIgnorePatterns: "",
   syncMaxFileSizeMb: 50,
+  syncMassDeletionGuard: true,
   syncOnStartup: false,
   syncOnSave: false,
   syncPeriodically: false,
