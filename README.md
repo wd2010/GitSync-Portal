@@ -151,7 +151,7 @@ scripts/                  Build/release checks and test scripts
 
 ## Project history
 
-This repository is a fork of [kaleido1/GitSync-Portal](https://github.com/kaleido1/GitSync-Portal), which in turn originated from `MorganTian886/Obsidian_Viewer`; the Git history retains the original authorship. It is maintained by [wd2010](https://github.com/wd2010) with additional features and fixes on top of the upstream project.
+This repository is a fork of the original **GitSync Portal** plugin by Kai Liu (GitHub: kaleido1), which in turn originated from `MorganTian886/Obsidian_Viewer`; the Git history retains the original authorship. It is maintained by [wd2010](https://github.com/wd2010) with additional features and fixes on top of the upstream project.
 
 ## License
 
