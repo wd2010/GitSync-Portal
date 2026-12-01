@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.1.21] - 2026-12-01
+
+### Changed
+
+- Renamed the plugin to **Vault GitSync Portal** so the community plugins listing no longer collides with the upstream `gitsync-portal` entry. The plugin ID is unchanged.
+
 ## [2.1.20] - 2026-12-01
 
 ### Changed

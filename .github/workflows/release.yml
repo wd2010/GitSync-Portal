@@ -64,5 +64,5 @@ jobs:
         run: >-
           gh release create "${{ github.ref_name }}"
           main.js manifest.json styles.css
-          --title "GitSync Portal ${{ github.ref_name }}"
+          --title "Vault GitSync Portal ${{ github.ref_name }}"
           --notes-file release-notes.md

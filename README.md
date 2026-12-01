@@ -1,20 +1,20 @@
-# GitSync Portal
+# Vault GitSync Portal
 
-GitSync Portal is a native Obsidian plugin that syncs your vault through GitHub — no system Git, Node.js, or shell commands required — and pairs it with a multilingual dashboard for search, favorites, reading history, and interactive quizzes.
+Vault GitSync Portal is a native Obsidian plugin that syncs your vault through GitHub — no system Git, Node.js, or shell commands required — and pairs it with a multilingual dashboard for search, favorites, reading history, and interactive quizzes.
 
 Works the same way on **Android, iOS, Windows, macOS, and Linux**.
 
-> GitSync Portal is an independent community project. It is not affiliated with or endorsed by Obsidian.
+> Vault GitSync Portal is an independent community project. It is not affiliated with or endorsed by Obsidian.
 
 <p align="center">
-  <img src="assets/screenshots/dashboard-desktop.png" alt="GitSync Portal dashboard in Obsidian on desktop" width="100%">
+  <img src="assets/screenshots/dashboard-desktop.png" alt="Vault GitSync Portal dashboard in Obsidian on desktop" width="100%">
 </p>
 
 ## Quick start
 
-1. Install GitSync Portal (see [Installation](#installation) below).
+1. Install Vault GitSync Portal (see [Installation](#installation) below).
 2. Create a GitHub [fine-grained personal access token](https://github.com/settings/tokens?type=beta) scoped to one repository, with **Contents: Read and write** permission.
-3. Open **Settings → GitSync Portal**, and enter the token, the repository as `owner/repository`, and a branch.
+3. Open **Settings → Vault GitSync Portal**, and enter the token, the repository as `owner/repository`, and a branch.
 4. Click **Test connection**, then run a manual sync and confirm the result.
 5. Once you're happy with it, turn on startup, save-triggered, or periodic sync.
 
@@ -47,8 +47,8 @@ Works the same way on **Android, iOS, Windows, macOS, and Linux**.
 ### Community Plugins (recommended)
 
 1. Open **Settings → Community plugins** and turn on community plugins.
-2. Select **Browse**, search for **GitSync Portal**, then **Install** and **Enable**.
-3. Open **Settings → GitSync Portal** and follow the [Quick start](#quick-start) above.
+2. Select **Browse**, search for **Vault GitSync Portal**, then **Install** and **Enable**.
+3. Open **Settings → Vault GitSync Portal** and follow the [Quick start](#quick-start) above.
 
 ### Manual install
 
@@ -58,13 +58,13 @@ Download `main.js`, `manifest.json`, and `styles.css` from the [latest release](
 <Vault>/.obsidian/plugins/vault-gitsync-portal/
 ```
 
-Reload Obsidian and enable **GitSync Portal** under **Settings → Community plugins**. Don't nest the files in a subfolder or install from a ZIP.
+Reload Obsidian and enable **Vault GitSync Portal** under **Settings → Community plugins**. Don't nest the files in a subfolder or install from a ZIP.
 
 Platform-specific steps (showing hidden folders on Windows/macOS/Android, iOS caveats) and upgrading from the plugin's earlier names (`gitsync-port`, `obsidian-viewer`) are covered in [INSTALL.md](INSTALL.md).
 
 ## Languages
 
-GitSync Portal can follow Obsidian's language setting (**System default**) or use a language you pick explicitly, under **Settings → GitSync Portal → Language**. The dashboard updates immediately; reload Obsidian to also refresh Command Palette entry names.
+Vault GitSync Portal can follow Obsidian's language setting (**System default**) or use a language you pick explicitly, under **Settings → Vault GitSync Portal → Language**. The dashboard updates immediately; reload Obsidian to also refresh Command Palette entry names.
 
 | Coverage | Languages |
 |---|---|
@@ -78,18 +78,18 @@ Any text not yet translated for a language falls back to English automatically.
 
 **First sync.** Files that exist on only one side are copied to the other — nothing is deleted on a first sync. A brand-new, empty GitHub repository is fine: the first two-way sync creates its initial commit from the local vault. Restoring a vault from scratch onto an existing repository should use **Pull only**.
 
-**Conflicts.** If the same path changed on both sides, GitSync Portal compares the local modification time against the latest remote commit for that path. The newer version wins and becomes the main file; the older version is kept as a device- and timestamp-labeled `.conflict-…` copy, which is excluded from future syncs so it can't loop back in as a conflict itself.
+**Conflicts.** If the same path changed on both sides, Vault GitSync Portal compares the local modification time against the latest remote commit for that path. The newer version wins and becomes the main file; the older version is kept as a device- and timestamp-labeled `.conflict-…` copy, which is excluded from future syncs so it can't loop back in as a conflict itself.
 
 **Two-way vs. one-directional.** The dashboard's primary action is two-way sync, with **Pull only** and **Push only** as secondary actions:
 - *Pull only* applies remote changes locally without uploading; displaced local content becomes a conflict copy.
 - *Push only* uploads local changes without applying remote changes; displaced remote content becomes a conflict copy. It also always publishes locally installed community plugin files that differ from the remote copy, so a plugin installed or updated on desktop reaches mobile on its next pull.
 
-**`.gitignore`.** GitSync Portal reads the vault's root `.gitignore` on every connection test and sync.
+**`.gitignore`.** Vault GitSync Portal reads the vault's root `.gitignore` on every connection test and sync.
 - With **Use .gitignore** on, the **Ignored paths** editor shows and edits that file, and it syncs like any other file.
 - With it off, `.gitignore` stays device-local, and **Ignored paths** becomes a separate, device-local ignore list.
 - **Apply .gitignore when pulling** (off by default) additionally hides matching remote paths from pull and conflict reconciliation — so a local-only `.gitignore` doesn't silently block incoming changes unless you opt in.
 
-**Retries.** If the remote branch changes while GitSync Portal is committing, it waits briefly, re-reads the branch head, and retries. If the change touched the same path being pushed, it re-reconciles instead of forcing the push.
+**Retries.** If the remote branch changes while Vault GitSync Portal is committing, it waits briefly, re-reads the branch head, and retries. If the change touched the same path being pushed, it re-reconciles instead of forcing the push.
 
 **Queueing.** Manual, startup, save-triggered, and periodic sync requests share one queue: a request that arrives mid-sync waits for the current one to finish rather than racing it. With **Sync on save** enabled, favorite/history changes restart a trailing 30-second timer, so a burst of edits triggers only one sync.
 
@@ -100,12 +100,12 @@ Included by default:
 - `.gitignore`
 - Obsidian themes and CSS snippets
 - Community plugin files, settings, and enablement lists
-- GitSync Portal's own program files
+- Vault GitSync Portal's own program files
 - Shared favorites and reading history (`sync-state.json`)
 
 Device-local by default:
 - Workspace layout files
-- GitSync Portal's local sync baseline and generated conflict copies
+- Vault GitSync Portal's local sync baseline and generated conflict copies
 - Obsidian Git runtime scripts
 - Legacy `gitsync-port`/`obsidian-viewer` migration directories
 

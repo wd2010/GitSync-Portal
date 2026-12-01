@@ -6,12 +6,12 @@ const packageJson = JSON.parse(fs.readFileSync("package.json", "utf8"));
 const versions = JSON.parse(fs.readFileSync("versions.json", "utf8"));
 const mainBundle = fs.readFileSync("main.js", "utf8");
 
-if (manifest.id !== "vault-gitsync-portal" || manifest.name !== "GitSync Portal") {
+if (manifest.id !== "vault-gitsync-portal" || manifest.name !== "Vault GitSync Portal") {
   throw new Error(`unexpected plugin identity: ${manifest.id} / ${manifest.name}`);
 }
 
 if (packageJson.name !== manifest.id || packageJson.repository?.url !== "https://github.com/wd2010/GitSync-Portal.git") {
-  throw new Error("package metadata does not match GitSync Portal");
+  throw new Error("package metadata does not match Vault GitSync Portal");
 }
 
 if (manifest.version !== packageJson.version) {
@@ -32,7 +32,7 @@ for (const file of ["main.js", "manifest.json", "styles.css"]) {
   }
 }
 
-for (const marker of ["GitSync Portal", "gitsync-portal", "gitsync-port-github-token", "obsidian-viewer-github-token"]) {
+for (const marker of ["Vault GitSync Portal", "gitsync-portal", "gitsync-port-github-token", "obsidian-viewer-github-token"]) {
   if (!mainBundle.includes(marker)) throw new Error(`main.js is missing identity or migration marker: ${marker}`);
 }
 

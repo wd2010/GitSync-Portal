@@ -1,10 +1,10 @@
-# Install GitSync Portal
+# Install Vault GitSync Portal
 
 The same plugin package supports Android, iOS, Windows, macOS, and Linux.
 
 ## Community installation
 
-After GitSync Portal is available in the Obsidian Community Plugins directory, open **Settings → Community plugins → Browse**, search for **GitSync Portal**, then select **Install** and **Enable**. Obsidian downloads the matching release assets automatically.
+After Vault GitSync Portal is available in the Obsidian Community Plugins directory, open **Settings → Community plugins → Browse**, search for **Vault GitSync Portal**, then select **Install** and **Enable**. Obsidian downloads the matching release assets automatically.
 
 ## Manual review installation
 
@@ -18,7 +18,7 @@ Do not create a nested directory and do not use a ZIP archive; the Obsidian comm
 
 ## Desktop
 
-On Windows, enable **Hidden items** in File Explorer. On macOS, press `Command + Shift + .` in Finder to show hidden files. Open the vault, navigate to `.obsidian/plugins/vault-gitsync-portal/`, place the three files there, reload Obsidian, and enable **GitSync Portal** under Community plugins.
+On Windows, enable **Hidden items** in File Explorer. On macOS, press `Command + Shift + .` in Finder to show hidden files. Open the vault, navigate to `.obsidian/plugins/vault-gitsync-portal/`, place the three files there, reload Obsidian, and enable **Vault GitSync Portal** under Community plugins.
 
 On Linux:
 
@@ -26,7 +26,7 @@ Copy the three files into `/path/to/Vault/.obsidian/plugins/vault-gitsync-portal
 
 ## Android
 
-Enable hidden files in your file manager, open the vault's `.obsidian/plugins/vault-gitsync-portal/` directory, copy the three files, fully close Obsidian, reopen it, and enable GitSync Portal.
+Enable hidden files in your file manager, open the vault's `.obsidian/plugins/vault-gitsync-portal/` directory, copy the three files, fully close Obsidian, reopen it, and enable Vault GitSync Portal.
 
 ## iPhone and iPad
 
@@ -34,18 +34,18 @@ The iOS Files app does not make hidden directories convenient to manage. The rec
 
 ## Upgrade from an earlier name
 
-Do not overwrite `.obsidian/plugins/gitsync-port/` or `.obsidian/plugins/obsidian-viewer/`, because GitSync Portal has a new plugin ID.
+Do not overwrite `.obsidian/plugins/gitsync-port/` or `.obsidian/plugins/obsidian-viewer/`, because Vault GitSync Portal has a new plugin ID.
 
 1. Disable the earlier plugin.
-2. Install GitSync Portal into `.obsidian/plugins/vault-gitsync-portal/`.
-3. Leave the old directory in place for the first GitSync Portal launch.
-4. Enable GitSync Portal and reload Obsidian.
+2. Install Vault GitSync Portal into `.obsidian/plugins/vault-gitsync-portal/`.
+3. Leave the old directory in place for the first Vault GitSync Portal launch.
+4. Enable Vault GitSync Portal and reload Obsidian.
 5. Verify settings, favorites, history, and GitHub connectivity.
 6. Remove the old directory only after the migration is confirmed.
 
-GitSync Portal reads `gitsync-port` and `obsidian-viewer` data and SecretStorage tokens when its own state has not yet been created.
+Vault GitSync Portal reads `gitsync-port` and `obsidian-viewer` data and SecretStorage tokens when its own state has not yet been created.
 
-## Updating GitSync Portal
+## Updating Vault GitSync Portal
 
 Community releases contain only these program files:
 
@@ -61,7 +61,7 @@ This preserves synchronization settings, favorites, reading history, and quiz pr
 
 1. Create a fine-grained GitHub token for the target vault repository.
 2. Grant `Contents: Read and write`.
-3. Open **Obsidian → Settings → GitSync Portal**.
+3. Open **Obsidian → Settings → Vault GitSync Portal**.
 4. Enter the token, `owner/repository`, and branch.
 5. Test the connection and run the first two-way sync manually.
 

@@ -2503,10 +2503,10 @@ var LANGUAGE_OPTIONS = {
   vi: "Ti\u1EBFng Vi\u1EC7t"
 };
 var EN = {
-  appName: "GitSync Portal",
+  appName: "Vault GitSync Portal",
   settingsIntro: "The dashboard, search, favorites, history, and interactive quizzes are stored in this vault's plugin data.",
   language: "Language",
-  languageDescription: "Choose the language used by GitSync Portal. System default follows the language selected in Obsidian.",
+  languageDescription: "Choose the language used by Vault GitSync Portal. System default follows the language selected in Obsidian.",
   syncSection: "Cross-platform GitHub sync",
   syncDescription: "Two-way sync through the GitHub REST API without system Git, so it works on Android, iOS, Windows, macOS, and Linux. The first sync keeps files unique to either side. If the same path conflicts, the newer version wins and the older version is preserved as a conflict copy.",
   githubToken: "GitHub token",
@@ -2560,7 +2560,7 @@ var EN = {
   useCurrentNoteDescription: "Set the currently open Markdown note as home.",
   setAsHome: "Set as home",
   openDashboardOnStartup: "Open dashboard on startup",
-  openDashboardOnStartupDescription: "Open GitSync Portal in the left sidebar after Obsidian finishes loading the layout.",
+  openDashboardOnStartupDescription: "Open Vault GitSync Portal in the left sidebar after Obsidian finishes loading the layout.",
   historyLimit: "Reading history limit",
   historyLimitDescription: "Keep the 10\u2013500 most recent notes.",
   readingDisplay: "Reading display",
@@ -2596,7 +2596,7 @@ var EN = {
   recentReadingEmpty: "Notes you open will appear here.",
   githubSync: "Cross-platform GitHub sync",
   defaultBranch: "Default branch",
-  tokenMissing: "No GitHub token is saved. Open GitSync Portal settings first.",
+  tokenMissing: "No GitHub token is saved. Open Vault GitSync Portal settings first.",
   searchPlaceholder: "Search filenames and note contents\u2026",
   searching: "Searching\u2026",
   searchResults: "Search results ({count})",
@@ -2614,7 +2614,7 @@ var EN = {
   showMoreHistory: "Show {count} more",
   pageOutline: "On this page",
   noHeadings: "The current note has no headings.",
-  openDashboard: "Open GitSync Portal",
+  openDashboard: "Open Vault GitSync Portal",
   openReadingDashboard: "Open reading dashboard",
   syncGitHubNow: "Sync with GitHub now",
   openHomeNote: "Open home note",
@@ -2635,8 +2635,8 @@ var EN = {
   removedFavorite: "Removed favorite: {name}",
   addedFavorite: "Added favorite: {name}",
   homeSet: "Home note set to: {name}",
-  sharedStateReadFailed: "GitSync Portal could not read the shared favorites/history file: {error}",
-  sharedStateWriteFailed: "GitSync Portal could not save the shared favorites/history file: {error}",
+  sharedStateReadFailed: "Vault GitSync Portal could not read the shared favorites/history file: {error}",
+  sharedStateWriteFailed: "Vault GitSync Portal could not save the shared favorites/history file: {error}",
   statusConnecting: "Connecting to GitHub\u2026",
   statusRemoteRetry: "The remote just changed. Waiting for it to settle before continuing (attempt {attempt})\u2026",
   syncRetryFailed: "Sync retries failed.",
@@ -2657,7 +2657,7 @@ var EN = {
   massDeletionBlocked: "Safety stop: {side} is missing {missing} of {total} previously synchronized files. Sync was stopped to prevent a large accidental deletion. Restore or review the missing files before syncing again.",
   massDeletionGuard: "Mass-deletion safety stop",
   massDeletionGuardDescription: "Stop syncing when many previously synchronized files disappear at once, to prevent large accidental deletions. Turn off if you regularly move or reorganize large batches of files.",
-  tokenRequired: "Save a GitHub token in GitSync Portal settings first.",
+  tokenRequired: "Save a GitHub token in Vault GitSync Portal settings first.",
   remoteTreeTooLarge: "The remote repository tree exceeds GitHub's recursive read limit. Sync stopped to avoid missing files.",
   statusScanning: "Scanning: {path}",
   unsupportedEncoding: "GitHub returned an unsupported encoding for {path}.",
@@ -2670,7 +2670,7 @@ var EN = {
   tokenInvalid: "The GitHub token is invalid or expired.",
   tokenForbidden: "The GitHub token lacks repository Contents read/write permission, or the request was rate-limited.",
   repositoryNotFound: "Repository, branch, or commit not found. Check the token scope and sync settings.",
-  remoteChanged: "The remote changed during sync, so GitSync Portal restarted automatically{detail}",
+  remoteChanged: "The remote changed during sync, so Vault GitSync Portal restarted automatically{detail}",
   apiFailed: "GitHub API request failed (HTTP {status}){detail}",
   repositoryFormat: "Repository must use the owner/repository format.",
   quizDefinition: "Quiz definition",
@@ -2704,7 +2704,7 @@ var EN = {
 var ZH = {
   settingsIntro: "\u9605\u8BFB\u5DE5\u4F5C\u53F0\u3001\u641C\u7D22\u3001\u6536\u85CF\u3001\u5386\u53F2\u548C\u4E92\u52A8\u6D4B\u9A8C\u5747\u4FDD\u5B58\u5728\u5F53\u524D Vault \u7684\u63D2\u4EF6\u6570\u636E\u4E2D\u3002",
   language: "\u8BED\u8A00",
-  languageDescription: "\u9009\u62E9 GitSync Portal \u4F7F\u7528\u7684\u8BED\u8A00\uFF1B\u201C\u8DDF\u968F\u7CFB\u7EDF\u201D\u4F1A\u91C7\u7528 Obsidian \u5F53\u524D\u9009\u62E9\u7684\u8BED\u8A00\u3002",
+  languageDescription: "\u9009\u62E9 Vault GitSync Portal \u4F7F\u7528\u7684\u8BED\u8A00\uFF1B\u201C\u8DDF\u968F\u7CFB\u7EDF\u201D\u4F1A\u91C7\u7528 Obsidian \u5F53\u524D\u9009\u62E9\u7684\u8BED\u8A00\u3002",
   syncSection: "GitHub \u8DE8\u5E73\u53F0\u540C\u6B65",
   syncDescription: "\u901A\u8FC7 GitHub REST API \u53CC\u5411\u540C\u6B65\uFF0C\u4E0D\u8C03\u7528\u7CFB\u7EDF Git\uFF0C\u56E0\u6B64\u53EF\u5728 Android\u3001iOS\u3001Windows\u3001macOS \u548C Linux \u4F7F\u7528\u3002\u9996\u6B21\u540C\u6B65\u4F1A\u4FDD\u7559\u4E24\u7AEF\u72EC\u6709\u6587\u4EF6\uFF1B\u540C\u4E00\u8DEF\u5F84\u51B2\u7A81\u65F6\uFF0C\u8F83\u65B0\u7684\u7248\u672C\u4F5C\u4E3A\u4E3B\u6587\u4EF6\uFF0C\u8F83\u65E7\u7248\u672C\u4FDD\u5B58\u4E3A conflict \u526F\u672C\u3002",
   githubTokenDescription: "\u5EFA\u8BAE\u4F7F\u7528\u53EA\u6388\u6743\u6B64\u4ED3\u5E93\u3001Contents: Read and write \u7684 fine-grained token\u3002Token \u7531 Obsidian SecretStorage \u4FDD\u5B58\uFF0C\u4E0D\u5199\u5165\u63D2\u4EF6 data.json\u3002",
@@ -2757,7 +2757,7 @@ var ZH = {
   useCurrentNoteDescription: "\u628A\u5F53\u524D\u6253\u5F00\u7684 Markdown \u7B14\u8BB0\u8BBE\u4E3A\u9996\u9875\u3002",
   setAsHome: "\u8BBE\u4E3A\u9996\u9875",
   openDashboardOnStartup: "\u542F\u52A8\u65F6\u6253\u5F00\u5DE5\u4F5C\u53F0",
-  openDashboardOnStartupDescription: "Obsidian \u5B8C\u6210\u5E03\u5C40\u52A0\u8F7D\u540E\u5728\u5DE6\u4FA7\u6253\u5F00 GitSync Portal\u3002",
+  openDashboardOnStartupDescription: "Obsidian \u5B8C\u6210\u5E03\u5C40\u52A0\u8F7D\u540E\u5728\u5DE6\u4FA7\u6253\u5F00 Vault GitSync Portal\u3002",
   historyLimit: "\u9605\u8BFB\u5386\u53F2\u4E0A\u9650",
   historyLimitDescription: "\u4FDD\u7559\u6700\u8FD1 10\u2013500 \u7BC7\u7B14\u8BB0\u3002",
   readingDisplay: "\u9605\u8BFB\u663E\u793A",
@@ -2793,7 +2793,7 @@ var ZH = {
   recentReadingEmpty: "\u6253\u5F00\u8FC7\u7684\u7B14\u8BB0\u4F1A\u51FA\u73B0\u5728\u8FD9\u91CC\u3002",
   githubSync: "GitHub \u8DE8\u5E73\u53F0\u540C\u6B65",
   defaultBranch: "\u9ED8\u8BA4\u5206\u652F",
-  tokenMissing: "\u5C1A\u672A\u4FDD\u5B58 GitHub token\uFF0C\u8BF7\u5148\u524D\u5F80 GitSync Portal \u8BBE\u7F6E\u3002",
+  tokenMissing: "\u5C1A\u672A\u4FDD\u5B58 GitHub token\uFF0C\u8BF7\u5148\u524D\u5F80 Vault GitSync Portal \u8BBE\u7F6E\u3002",
   searchPlaceholder: "\u641C\u7D22\u6587\u4EF6\u540D\u548C\u6B63\u6587\u2026",
   searching: "\u6B63\u5728\u641C\u7D22\u2026",
   searchResults: "\u641C\u7D22\u7ED3\u679C\uFF08{count}\uFF09",
@@ -2811,7 +2811,7 @@ var ZH = {
   showMoreHistory: "\u518D\u663E\u793A {count} \u6761",
   pageOutline: "\u672C\u9875\u76EE\u5F55",
   noHeadings: "\u5F53\u524D\u7B14\u8BB0\u6CA1\u6709\u6807\u9898\u3002",
-  openDashboard: "\u6253\u5F00 GitSync Portal",
+  openDashboard: "\u6253\u5F00 Vault GitSync Portal",
   openReadingDashboard: "\u6253\u5F00\u9605\u8BFB\u5DE5\u4F5C\u53F0",
   syncGitHubNow: "\u7ACB\u5373\u4E0E GitHub \u53CC\u5411\u540C\u6B65",
   openHomeNote: "\u6253\u5F00\u9996\u9875\u7B14\u8BB0",
@@ -2832,8 +2832,8 @@ var ZH = {
   removedFavorite: "\u5DF2\u53D6\u6D88\u6536\u85CF\uFF1A{name}",
   addedFavorite: "\u5DF2\u6536\u85CF\uFF1A{name}",
   homeSet: "\u9996\u9875\u5DF2\u8BBE\u4E3A\uFF1A{name}",
-  sharedStateReadFailed: "GitSync Portal \u5171\u4EAB\u6536\u85CF/\u5386\u53F2\u6587\u4EF6\u8BFB\u53D6\u5931\u8D25\uFF1A{error}",
-  sharedStateWriteFailed: "GitSync Portal \u5171\u4EAB\u6536\u85CF/\u5386\u53F2\u6587\u4EF6\u4FDD\u5B58\u5931\u8D25\uFF1A{error}",
+  sharedStateReadFailed: "Vault GitSync Portal \u5171\u4EAB\u6536\u85CF/\u5386\u53F2\u6587\u4EF6\u8BFB\u53D6\u5931\u8D25\uFF1A{error}",
+  sharedStateWriteFailed: "Vault GitSync Portal \u5171\u4EAB\u6536\u85CF/\u5386\u53F2\u6587\u4EF6\u4FDD\u5B58\u5931\u8D25\uFF1A{error}",
   statusConnecting: "\u6B63\u5728\u8FDE\u63A5 GitHub\u2026",
   statusRemoteRetry: "\u8FDC\u7AEF\u521A\u521A\u66F4\u65B0\uFF0C\u7B49\u5F85\u8FDC\u7AEF\u7A33\u5B9A\u540E\u7EE7\u7EED\u540C\u6B65\uFF08\u7B2C {attempt} \u6B21\uFF09\u2026",
   syncRetryFailed: "\u540C\u6B65\u91CD\u8BD5\u5931\u8D25\u3002",
@@ -2854,7 +2854,7 @@ var ZH = {
   massDeletionBlocked: "\u5B89\u5168\u7194\u65AD\uFF1A{side} \u7F3A\u5C11\u4E0A\u6B21\u5DF2\u540C\u6B65\u7684 {total} \u4E2A\u6587\u4EF6\u4E2D\u7684 {missing} \u4E2A\u3002\u4E3A\u9632\u6B62\u5927\u89C4\u6A21\u8BEF\u5220\uFF0C\u5DF2\u505C\u6B62\u540C\u6B65\uFF1B\u8BF7\u5148\u6062\u590D\u6216\u6838\u5BF9\u7F3A\u5931\u6587\u4EF6\u3002",
   massDeletionGuard: "\u5927\u89C4\u6A21\u8BEF\u5220\u7194\u65AD",
   massDeletionGuardDescription: "\u5F53\u5927\u91CF\u5DF2\u540C\u6B65\u6587\u4EF6\u7A81\u7136\u6D88\u5931\u65F6\u505C\u6B62\u540C\u6B65\uFF0C\u9632\u6B62\u5927\u89C4\u6A21\u8BEF\u5220\u3002\u5982\u679C\u4F60\u7ECF\u5E38\u6279\u91CF\u79FB\u52A8\u6216\u6574\u7406\u5927\u91CF\u6587\u4EF6\uFF0C\u53EF\u4EE5\u5173\u95ED\u6B64\u5F00\u5173\u3002",
-  tokenRequired: "\u8BF7\u5148\u5728 GitSync Portal \u8BBE\u7F6E\u4E2D\u4FDD\u5B58 GitHub token\u3002",
+  tokenRequired: "\u8BF7\u5148\u5728 Vault GitSync Portal \u8BBE\u7F6E\u4E2D\u4FDD\u5B58 GitHub token\u3002",
   remoteTreeTooLarge: "\u8FDC\u7AEF\u4ED3\u5E93\u6587\u4EF6\u6811\u8D85\u8FC7 GitHub \u5355\u6B21\u9012\u5F52\u8BFB\u53D6\u4E0A\u9650\uFF0C\u5DF2\u505C\u6B62\u540C\u6B65\u4EE5\u907F\u514D\u9057\u6F0F\u6587\u4EF6\u3002",
   statusScanning: "\u6B63\u5728\u626B\u63CF\uFF1A{path}",
   unsupportedEncoding: "GitHub \u8FD4\u56DE\u4E86\u4E0D\u652F\u6301\u7684\u7F16\u7801\uFF1A{path}",
@@ -2901,7 +2901,7 @@ var ZH = {
 var ZH_TW = {
   ...ZH,
   language: "\u8A9E\u8A00",
-  languageDescription: "\u9078\u64C7 GitSync Portal \u4F7F\u7528\u7684\u8A9E\u8A00\uFF1B\u300C\u8DDF\u96A8\u7CFB\u7D71\u300D\u6703\u63A1\u7528 Obsidian \u76EE\u524D\u9078\u64C7\u7684\u8A9E\u8A00\u3002",
+  languageDescription: "\u9078\u64C7 Vault GitSync Portal \u4F7F\u7528\u7684\u8A9E\u8A00\uFF1B\u300C\u8DDF\u96A8\u7CFB\u7D71\u300D\u6703\u63A1\u7528 Obsidian \u76EE\u524D\u9078\u64C7\u7684\u8A9E\u8A00\u3002",
   settingsIntro: "\u95B1\u8B80\u5DE5\u4F5C\u53F0\u3001\u641C\u5C0B\u3001\u6536\u85CF\u3001\u6B77\u53F2\u548C\u4E92\u52D5\u6E2C\u9A57\u5747\u5132\u5B58\u5728\u76EE\u524D Vault \u7684\u5916\u639B\u8CC7\u6599\u4E2D\u3002",
   syncDescription: "\u900F\u904E GitHub REST API \u96D9\u5411\u540C\u6B65\uFF0C\u4E0D\u547C\u53EB\u7CFB\u7D71 Git\uFF0C\u56E0\u6B64\u53EF\u5728 Android\u3001iOS\u3001Windows\u3001macOS \u548C Linux \u4F7F\u7528\u3002\u9996\u6B21\u540C\u6B65\u6703\u4FDD\u7559\u5169\u7AEF\u7368\u6709\u6A94\u6848\uFF1B\u540C\u4E00\u8DEF\u5F91\u885D\u7A81\u6642\uFF0C\u8F03\u65B0\u7684\u7248\u672C\u4F5C\u70BA\u4E3B\u6A94\u6848\uFF0C\u8F03\u820A\u7248\u672C\u5132\u5B58\u70BA conflict \u526F\u672C\u3002",
   repository: "\u5132\u5B58\u5EAB",
@@ -2939,7 +2939,7 @@ var ZH_TW = {
 var JA = {
   settingsIntro: "\u30C0\u30C3\u30B7\u30E5\u30DC\u30FC\u30C9\u3001\u691C\u7D22\u3001\u304A\u6C17\u306B\u5165\u308A\u3001\u5C65\u6B74\u3001\u30A4\u30F3\u30BF\u30E9\u30AF\u30C6\u30A3\u30D6\u30AF\u30A4\u30BA\u306F\u3001\u3053\u306E Vault \u306E\u30D7\u30E9\u30B0\u30A4\u30F3\u30C7\u30FC\u30BF\u306B\u4FDD\u5B58\u3055\u308C\u307E\u3059\u3002",
   language: "\u8A00\u8A9E",
-  languageDescription: "GitSync Portal \u3067\u4F7F\u7528\u3059\u308B\u8A00\u8A9E\u3092\u9078\u629E\u3057\u307E\u3059\u3002\u300C\u30B7\u30B9\u30C6\u30E0\u8A2D\u5B9A\u300D\u306F Obsidian \u3067\u9078\u629E\u4E2D\u306E\u8A00\u8A9E\u306B\u5F93\u3044\u307E\u3059\u3002",
+  languageDescription: "Vault GitSync Portal \u3067\u4F7F\u7528\u3059\u308B\u8A00\u8A9E\u3092\u9078\u629E\u3057\u307E\u3059\u3002\u300C\u30B7\u30B9\u30C6\u30E0\u8A2D\u5B9A\u300D\u306F Obsidian \u3067\u9078\u629E\u4E2D\u306E\u8A00\u8A9E\u306B\u5F93\u3044\u307E\u3059\u3002",
   syncSection: "GitHub \u30AF\u30ED\u30B9\u30D7\u30E9\u30C3\u30C8\u30D5\u30A9\u30FC\u30E0\u540C\u671F",
   githubTokenDescription: "\u3053\u306E\u30EA\u30DD\u30B8\u30C8\u30EA\u3060\u3051\u306B Contents: Read and write \u3092\u8A31\u53EF\u3057\u305F fine-grained token \u3092\u63A8\u5968\u3057\u307E\u3059\u3002Token \u306F Obsidian SecretStorage \u306B\u4FDD\u5B58\u3055\u308C\u307E\u3059\u3002",
   clearToken: "Token \u3092\u524A\u9664",
@@ -3033,7 +3033,7 @@ var JA = {
 var KO = {
   settingsIntro: "\uB300\uC2DC\uBCF4\uB4DC, \uAC80\uC0C9, \uC990\uACA8\uCC3E\uAE30, \uAE30\uB85D \uBC0F \uB300\uD654\uD615 \uD034\uC988\uB294 \uD604\uC7AC Vault\uC758 \uD50C\uB7EC\uADF8\uC778 \uB370\uC774\uD130\uC5D0 \uC800\uC7A5\uB429\uB2C8\uB2E4.",
   language: "\uC5B8\uC5B4",
-  languageDescription: "GitSync Portal\uC5D0\uC11C \uC0AC\uC6A9\uD560 \uC5B8\uC5B4\uB97C \uC120\uD0DD\uD569\uB2C8\uB2E4. \uC2DC\uC2A4\uD15C \uAE30\uBCF8\uAC12\uC740 Obsidian\uC5D0\uC11C \uC120\uD0DD\uD55C \uC5B8\uC5B4\uB97C \uB530\uB985\uB2C8\uB2E4.",
+  languageDescription: "Vault GitSync Portal\uC5D0\uC11C \uC0AC\uC6A9\uD560 \uC5B8\uC5B4\uB97C \uC120\uD0DD\uD569\uB2C8\uB2E4. \uC2DC\uC2A4\uD15C \uAE30\uBCF8\uAC12\uC740 Obsidian\uC5D0\uC11C \uC120\uD0DD\uD55C \uC5B8\uC5B4\uB97C \uB530\uB985\uB2C8\uB2E4.",
   syncSection: "GitHub \uD06C\uB85C\uC2A4 \uD50C\uB7AB\uD3FC \uB3D9\uAE30\uD654",
   githubTokenDescription: "\uC774 \uC800\uC7A5\uC18C\uC5D0\uB9CC Contents: Read and write \uAD8C\uD55C\uC744 \uBD80\uC5EC\uD55C fine-grained token\uC744 \uAD8C\uC7A5\uD569\uB2C8\uB2E4. Token\uC740 Obsidian SecretStorage\uC5D0 \uC800\uC7A5\uB429\uB2C8\uB2E4.",
   clearToken: "Token \uC9C0\uC6B0\uAE30",
@@ -3127,7 +3127,7 @@ var KO = {
 var ES = {
   settingsIntro: "El panel, la b\xFAsqueda, los favoritos, el historial y los cuestionarios interactivos se guardan en los datos del complemento de este Vault.",
   language: "Idioma",
-  languageDescription: "Elige el idioma de GitSync Portal. La opci\xF3n del sistema sigue el idioma seleccionado en Obsidian.",
+  languageDescription: "Elige el idioma de Vault GitSync Portal. La opci\xF3n del sistema sigue el idioma seleccionado en Obsidian.",
   syncSection: "Sincronizaci\xF3n multiplataforma con GitHub",
   syncDescription: "Sincronizaci\xF3n bidireccional mediante la API REST de GitHub, sin depender del Git del sistema. Funciona en Android, iOS, Windows, macOS y Linux. La primera sincronizaci\xF3n conserva los archivos exclusivos de ambos lados; si una ruta entra en conflicto, se conserva la versi\xF3n m\xE1s reciente y la anterior se guarda como copia de conflicto.",
   githubTokenDescription: "Usa un token detallado limitado a este repositorio con Contents: Read and write. Obsidian SecretStorage evita que el token se guarde en data.json.",
@@ -3170,7 +3170,7 @@ var ES = {
   useCurrentNoteDescription: "Establece la nota Markdown abierta como nota de inicio.",
   setAsHome: "Establecer como inicio",
   openDashboardOnStartup: "Abrir el panel al iniciar",
-  openDashboardOnStartupDescription: "Abre GitSync Portal en la barra lateral izquierda despu\xE9s de cargar el dise\xF1o de Obsidian.",
+  openDashboardOnStartupDescription: "Abre Vault GitSync Portal en la barra lateral izquierda despu\xE9s de cargar el dise\xF1o de Obsidian.",
   historyLimit: "L\xEDmite del historial de lectura",
   historyLimitDescription: "Conserva las 10\u2013500 notas m\xE1s recientes.",
   readingDisplay: "Vista de lectura",
@@ -3205,7 +3205,7 @@ var ES = {
   recentReadingEmpty: "Las notas abiertas aparecer\xE1n aqu\xED.",
   githubSync: "Sincronizaci\xF3n multiplataforma con GitHub",
   defaultBranch: "Rama predeterminada",
-  tokenMissing: "No hay ning\xFAn token de GitHub guardado. Abre primero los ajustes de GitSync Portal.",
+  tokenMissing: "No hay ning\xFAn token de GitHub guardado. Abre primero los ajustes de Vault GitSync Portal.",
   searchPlaceholder: "Buscar nombres y contenido de notas\u2026",
   searching: "Buscando\u2026",
   searchResults: "Resultados ({count})",
@@ -3232,7 +3232,7 @@ var ES = {
   statusPulling: "Aplicando cambio remoto: {path}",
   statusPushing: "Subiendo cambio local: {path}",
   statusComplete: "Sincronizaci\xF3n completada",
-  tokenRequired: "Guarda primero un token de GitHub en los ajustes de GitSync Portal.",
+  tokenRequired: "Guarda primero un token de GitHub en los ajustes de Vault GitSync Portal.",
   tokenInvalid: "El token de GitHub no es v\xE1lido o ha caducado.",
   repositoryNotFound: "No se encontr\xF3 el repositorio, la rama o el commit. Comprueba el token y los ajustes.",
   repositoryFormat: "El repositorio debe usar el formato propietario/repositorio.",
@@ -3253,7 +3253,7 @@ var ES = {
 var DE = {
   settingsIntro: "Dashboard, Suche, Favoriten, Verlauf und interaktive Quizze werden in den Plugin-Daten dieses Vaults gespeichert.",
   language: "Sprache",
-  languageDescription: "W\xE4hle die Sprache von GitSync Portal. Die Systemeinstellung folgt der in Obsidian ausgew\xE4hlten Sprache.",
+  languageDescription: "W\xE4hle die Sprache von Vault GitSync Portal. Die Systemeinstellung folgt der in Obsidian ausgew\xE4hlten Sprache.",
   syncSection: "Plattform\xFCbergreifende GitHub-Synchronisierung",
   syncDescription: "Bidirektionale Synchronisierung \xFCber die GitHub REST API ohne System-Git. Sie funktioniert unter Android, iOS, Windows, macOS und Linux. Beim ersten Abgleich bleiben Dateien beider Seiten erhalten; bei einem Pfadkonflikt gewinnt die neuere Version und die \xE4ltere wird als Konfliktkopie gespeichert.",
   githubTokenDescription: "Empfohlen wird ein auf dieses Repository begrenztes Fine-grained Token mit Contents: Read and write. Obsidian SecretStorage h\xE4lt das Token aus data.json heraus.",
@@ -3296,7 +3296,7 @@ var DE = {
   useCurrentNoteDescription: "Die aktuell ge\xF6ffnete Markdown-Notiz als Startnotiz festlegen.",
   setAsHome: "Als Start festlegen",
   openDashboardOnStartup: "Dashboard beim Start \xF6ffnen",
-  openDashboardOnStartupDescription: "GitSync Portal nach dem Laden des Obsidian-Layouts in der linken Seitenleiste \xF6ffnen.",
+  openDashboardOnStartupDescription: "Vault GitSync Portal nach dem Laden des Obsidian-Layouts in der linken Seitenleiste \xF6ffnen.",
   historyLimit: "Limit des Leseverlaufs",
   historyLimitDescription: "Die 10\u2013500 zuletzt gelesenen Notizen behalten.",
   readingDisplay: "Leseansicht",
@@ -3354,7 +3354,7 @@ var DE = {
   statusPulling: "Entfernte \xC4nderung wird angewendet: {path}",
   statusPushing: "Lokale \xC4nderung wird hochgeladen: {path}",
   statusComplete: "Synchronisierung abgeschlossen",
-  tokenRequired: "Speichere zuerst ein GitHub-Token in den Einstellungen von GitSync Portal.",
+  tokenRequired: "Speichere zuerst ein GitHub-Token in den Einstellungen von Vault GitSync Portal.",
   tokenInvalid: "Das GitHub-Token ist ung\xFCltig oder abgelaufen.",
   repositoryNotFound: "Repository, Branch oder Commit nicht gefunden. Token und Einstellungen pr\xFCfen.",
   repositoryFormat: "Das Repository muss das Format Eigent\xFCmer/Repository verwenden.",
@@ -3375,7 +3375,7 @@ var DE = {
 var IT = {
   settingsIntro: "Dashboard, ricerca, preferiti, cronologia e quiz interattivi vengono salvati nei dati del plugin di questo Vault.",
   language: "Lingua",
-  languageDescription: "Scegli la lingua di GitSync Portal. L'impostazione di sistema segue la lingua selezionata in Obsidian.",
+  languageDescription: "Scegli la lingua di Vault GitSync Portal. L'impostazione di sistema segue la lingua selezionata in Obsidian.",
   syncSection: "Sincronizzazione GitHub multipiattaforma",
   syncDescription: "Sincronizzazione bidirezionale tramite API REST di GitHub senza usare Git di sistema. Funziona su Android, iOS, Windows, macOS e Linux. La prima sincronizzazione conserva i file presenti su un solo lato; in caso di conflitto sullo stesso percorso, prevale la versione pi\xF9 recente e quella precedente viene salvata come copia di conflitto.",
   githubTokenDescription: "Usa un fine-grained token limitato a questo repository con Contents: Read and write. Obsidian SecretStorage impedisce che il token venga scritto in data.json.",
@@ -3418,7 +3418,7 @@ var IT = {
   useCurrentNoteDescription: "Imposta la nota Markdown aperta come nota iniziale.",
   setAsHome: "Imposta come iniziale",
   openDashboardOnStartup: "Apri dashboard all'avvio",
-  openDashboardOnStartupDescription: "Apre GitSync Portal nella barra laterale sinistra dopo il caricamento del layout di Obsidian.",
+  openDashboardOnStartupDescription: "Apre Vault GitSync Portal nella barra laterale sinistra dopo il caricamento del layout di Obsidian.",
   historyLimit: "Limite cronologia di lettura",
   historyLimitDescription: "Conserva le 10\u2013500 note pi\xF9 recenti.",
   readingDisplay: "Visualizzazione di lettura",
@@ -3476,7 +3476,7 @@ var IT = {
   statusPulling: "Applicazione modifica remota: {path}",
   statusPushing: "Caricamento modifica locale: {path}",
   statusComplete: "Sincronizzazione completata",
-  tokenRequired: "Salva prima un token GitHub nelle impostazioni di GitSync Portal.",
+  tokenRequired: "Salva prima un token GitHub nelle impostazioni di Vault GitSync Portal.",
   tokenInvalid: "Il token GitHub non \xE8 valido o \xE8 scaduto.",
   repositoryNotFound: "Repository, branch o commit non trovato. Controlla token e impostazioni.",
   repositoryFormat: "Il repository deve usare il formato proprietario/repository.",
@@ -3496,7 +3496,7 @@ var IT = {
 };
 var FR = {
   language: "Langue",
-  languageDescription: "Choisissez la langue de GitSync Portal. Le r\xE9glage syst\xE8me suit la langue s\xE9lectionn\xE9e dans Obsidian.",
+  languageDescription: "Choisissez la langue de Vault GitSync Portal. Le r\xE9glage syst\xE8me suit la langue s\xE9lectionn\xE9e dans Obsidian.",
   syncSection: "Synchronisation GitHub multiplateforme",
   repository: "D\xE9p\xF4t",
   branch: "Branche",
@@ -3537,7 +3537,7 @@ var FR = {
 };
 var AR = {
   language: "\u0627\u0644\u0644\u063A\u0629",
-  languageDescription: "\u0627\u062E\u062A\u0631 \u0644\u063A\u0629 GitSync Portal. \u064A\u062A\u0628\u0639 \u0625\u0639\u062F\u0627\u062F \u0627\u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0644\u063A\u0629 \u0627\u0644\u0645\u062D\u062F\u062F\u0629 \u0641\u064A Obsidian.",
+  languageDescription: "\u0627\u062E\u062A\u0631 \u0644\u063A\u0629 Vault GitSync Portal. \u064A\u062A\u0628\u0639 \u0625\u0639\u062F\u0627\u062F \u0627\u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0644\u063A\u0629 \u0627\u0644\u0645\u062D\u062F\u062F\u0629 \u0641\u064A Obsidian.",
   syncSection: "\u0645\u0632\u0627\u0645\u0646\u0629 GitHub \u0639\u0628\u0631 \u0627\u0644\u0645\u0646\u0635\u0627\u062A",
   repository: "\u0627\u0644\u0645\u0633\u062A\u0648\u062F\u0639",
   branch: "\u0627\u0644\u0641\u0631\u0639",
@@ -3571,7 +3571,7 @@ var AR = {
 };
 var BN = {
   language: "\u09AD\u09BE\u09B7\u09BE",
-  languageDescription: "GitSync Portal-\u098F\u09B0 \u09AD\u09BE\u09B7\u09BE \u09AC\u09C7\u099B\u09C7 \u09A8\u09BF\u09A8\u0964 \u09B8\u09BF\u09B8\u09CD\u099F\u09C7\u09AE \u09A1\u09BF\u09AB\u09B2\u09CD\u099F Obsidian-\u098F \u09A8\u09BF\u09B0\u09CD\u09AC\u09BE\u099A\u09BF\u09A4 \u09AD\u09BE\u09B7\u09BE \u0985\u09A8\u09C1\u09B8\u09B0\u09A3 \u0995\u09B0\u09C7\u0964",
+  languageDescription: "Vault GitSync Portal-\u098F\u09B0 \u09AD\u09BE\u09B7\u09BE \u09AC\u09C7\u099B\u09C7 \u09A8\u09BF\u09A8\u0964 \u09B8\u09BF\u09B8\u09CD\u099F\u09C7\u09AE \u09A1\u09BF\u09AB\u09B2\u09CD\u099F Obsidian-\u098F \u09A8\u09BF\u09B0\u09CD\u09AC\u09BE\u099A\u09BF\u09A4 \u09AD\u09BE\u09B7\u09BE \u0985\u09A8\u09C1\u09B8\u09B0\u09A3 \u0995\u09B0\u09C7\u0964",
   syncSection: "\u0995\u09CD\u09B0\u09B8-\u09AA\u09CD\u09B2\u09CD\u09AF\u09BE\u099F\u09AB\u09B0\u09CD\u09AE GitHub \u09B8\u09BF\u0999\u09CD\u0995",
   repository: "\u09B0\u09BF\u09AA\u09CB\u099C\u09BF\u099F\u09B0\u09BF",
   branch: "\u09AC\u09CD\u09B0\u09BE\u099E\u09CD\u099A",
@@ -3605,7 +3605,7 @@ var BN = {
 };
 var NL = {
   language: "Taal",
-  languageDescription: "Kies de taal van GitSync Portal. De systeeminstelling volgt de taal die in Obsidian is gekozen.",
+  languageDescription: "Kies de taal van Vault GitSync Portal. De systeeminstelling volgt de taal die in Obsidian is gekozen.",
   syncSection: "Platformonafhankelijke GitHub-synchronisatie",
   repository: "Repository",
   branch: "Branch",
@@ -3639,7 +3639,7 @@ var NL = {
 };
 var PL = {
   language: "J\u0119zyk",
-  languageDescription: "Wybierz j\u0119zyk GitSync Portal. Ustawienie systemowe u\u017Cywa j\u0119zyka wybranego w Obsidian.",
+  languageDescription: "Wybierz j\u0119zyk Vault GitSync Portal. Ustawienie systemowe u\u017Cywa j\u0119zyka wybranego w Obsidian.",
   syncSection: "Wieloplatformowa synchronizacja GitHub",
   repository: "Repozytorium",
   branch: "Ga\u0142\u0105\u017A",
@@ -3673,7 +3673,7 @@ var PL = {
 };
 var PT = {
   language: "Idioma",
-  languageDescription: "Escolha o idioma do GitSync Portal. A op\xE7\xE3o do sistema segue o idioma selecionado no Obsidian.",
+  languageDescription: "Escolha o idioma do Vault GitSync Portal. A op\xE7\xE3o do sistema segue o idioma selecionado no Obsidian.",
   syncSection: "Sincroniza\xE7\xE3o GitHub multiplataforma",
   repository: "Reposit\xF3rio",
   branch: "Branch",
@@ -3716,7 +3716,7 @@ var PT_BR = {
 };
 var RO = {
   language: "Limb\u0103",
-  languageDescription: "Alege limba GitSync Portal. Setarea sistemului urmeaz\u0103 limba selectat\u0103 \xEEn Obsidian.",
+  languageDescription: "Alege limba Vault GitSync Portal. Setarea sistemului urmeaz\u0103 limba selectat\u0103 \xEEn Obsidian.",
   syncSection: "Sincronizare GitHub multiplatform\u0103",
   repository: "Repository",
   branch: "Ramur\u0103",
@@ -3750,7 +3750,7 @@ var RO = {
 };
 var RU = {
   language: "\u042F\u0437\u044B\u043A",
-  languageDescription: "\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u044F\u0437\u044B\u043A GitSync Portal. \u0421\u0438\u0441\u0442\u0435\u043C\u043D\u044B\u0439 \u0432\u0430\u0440\u0438\u0430\u043D\u0442 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442 \u044F\u0437\u044B\u043A, \u0432\u044B\u0431\u0440\u0430\u043D\u043D\u044B\u0439 \u0432 Obsidian.",
+  languageDescription: "\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u044F\u0437\u044B\u043A Vault GitSync Portal. \u0421\u0438\u0441\u0442\u0435\u043C\u043D\u044B\u0439 \u0432\u0430\u0440\u0438\u0430\u043D\u0442 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442 \u044F\u0437\u044B\u043A, \u0432\u044B\u0431\u0440\u0430\u043D\u043D\u044B\u0439 \u0432 Obsidian.",
   syncSection: "\u041A\u0440\u043E\u0441\u0441\u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u0435\u043D\u043D\u0430\u044F \u0441\u0438\u043D\u0445\u0440\u043E\u043D\u0438\u0437\u0430\u0446\u0438\u044F GitHub",
   repository: "\u0420\u0435\u043F\u043E\u0437\u0438\u0442\u043E\u0440\u0438\u0439",
   branch: "\u0412\u0435\u0442\u043A\u0430",
@@ -3784,7 +3784,7 @@ var RU = {
 };
 var SV = {
   language: "Spr\xE5k",
-  languageDescription: "V\xE4lj spr\xE5k f\xF6r GitSync Portal. Systeminst\xE4llningen f\xF6ljer spr\xE5ket som valts i Obsidian.",
+  languageDescription: "V\xE4lj spr\xE5k f\xF6r Vault GitSync Portal. Systeminst\xE4llningen f\xF6ljer spr\xE5ket som valts i Obsidian.",
   syncSection: "Plattformsoberoende GitHub-synkronisering",
   repository: "Katalog",
   branch: "Gren",
@@ -3818,7 +3818,7 @@ var SV = {
 };
 var TR = {
   language: "Dil",
-  languageDescription: "GitSync Portal dilini se\xE7in. Sistem se\xE7ene\u011Fi Obsidian'da se\xE7ili dili izler.",
+  languageDescription: "Vault GitSync Portal dilini se\xE7in. Sistem se\xE7ene\u011Fi Obsidian'da se\xE7ili dili izler.",
   syncSection: "Platformlar aras\u0131 GitHub e\u015Fitleme",
   repository: "Depo",
   branch: "Dal",
@@ -3852,7 +3852,7 @@ var TR = {
 };
 var UK = {
   language: "\u041C\u043E\u0432\u0430",
-  languageDescription: "\u0412\u0438\u0431\u0435\u0440\u0456\u0442\u044C \u043C\u043E\u0432\u0443 GitSync Portal. \u0421\u0438\u0441\u0442\u0435\u043C\u043D\u0438\u0439 \u0432\u0430\u0440\u0456\u0430\u043D\u0442 \u0432\u0438\u043A\u043E\u0440\u0438\u0441\u0442\u043E\u0432\u0443\u0454 \u043C\u043E\u0432\u0443, \u0432\u0438\u0431\u0440\u0430\u043D\u0443 \u0432 Obsidian.",
+  languageDescription: "\u0412\u0438\u0431\u0435\u0440\u0456\u0442\u044C \u043C\u043E\u0432\u0443 Vault GitSync Portal. \u0421\u0438\u0441\u0442\u0435\u043C\u043D\u0438\u0439 \u0432\u0430\u0440\u0456\u0430\u043D\u0442 \u0432\u0438\u043A\u043E\u0440\u0438\u0441\u0442\u043E\u0432\u0443\u0454 \u043C\u043E\u0432\u0443, \u0432\u0438\u0431\u0440\u0430\u043D\u0443 \u0432 Obsidian.",
   syncSection: "\u041A\u0440\u043E\u0441\u043F\u043B\u0430\u0442\u0444\u043E\u0440\u043C\u043D\u0430 \u0441\u0438\u043D\u0445\u0440\u043E\u043D\u0456\u0437\u0430\u0446\u0456\u044F GitHub",
   repository: "\u0420\u0435\u043F\u043E\u0437\u0438\u0442\u043E\u0440\u0456\u0439",
   branch: "\u0413\u0456\u043B\u043A\u0430",
@@ -3886,7 +3886,7 @@ var UK = {
 };
 var VI = {
   language: "Ng\xF4n ng\u1EEF",
-  languageDescription: "Ch\u1ECDn ng\xF4n ng\u1EEF cho GitSync Portal. T\xF9y ch\u1ECDn h\u1EC7 th\u1ED1ng d\xF9ng ng\xF4n ng\u1EEF \u0111\xE3 ch\u1ECDn trong Obsidian.",
+  languageDescription: "Ch\u1ECDn ng\xF4n ng\u1EEF cho Vault GitSync Portal. T\xF9y ch\u1ECDn h\u1EC7 th\u1ED1ng d\xF9ng ng\xF4n ng\u1EEF \u0111\xE3 ch\u1ECDn trong Obsidian.",
   syncSection: "\u0110\u1ED3ng b\u1ED9 GitHub \u0111a n\u1EC1n t\u1EA3ng",
   repository: "Kho l\u01B0u tr\u1EEF",
   branch: "Nh\xE1nh",
